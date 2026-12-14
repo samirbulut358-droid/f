@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mecliw — Tibbiyot Klinikasi</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome ikonkalar uchun -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-bold">M.</span> Mecliw
+            </a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger" aria-label="Menyuni ochish">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+
+            <nav class="nav-links">
+                <a href="#hero">Bosh sahifa</a>
+                <a href="#about">Biz haqimizda</a>
+                <a href="#quality">Afzalliklar</a>
+                <a href="#testimonials">Fikrlar</a>
+                <a href="#services">Savol-javob</a>
+                <a href="#contact" class="btn btn-primary mobile-cta">Bog'lanish</a>
+            </nav>
+
+            <a href="#contact" class="btn btn-primary desktop-cta">Bog'lanish</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>
+                    Hayotning har bir
+                    <span class="pill-avatars">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=100&q=80" alt="Shifokor">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=100&q=80" alt="Shifokor">
+                        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=100&q=80" alt="Shifokor">
+                        <span class="pill-arrow"><i class="fa-solid fa-arrow-up-right"></i></span>
+                    </span>
+                    bosqichi uchun ishonchli g'amxo'rlik
+                </h1>
+                <p class="subtitle">
+                    Zamonaviy diagnostika va tajribali shifokorlar jamoasi siz va oilangiz salomatligi yo'lida xizmat ko'rsatadi.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">Xizmatlarni ko'rish</a>
+                    <a href="#contact" class="btn btn-outline">Konsultatsiya olish</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>200+</h3>
+                        <p>Malakali shifokorlar</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>70K+</h3>
+                        <p>Mamnun bemorlar</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80" alt="Bosh shifokor" class="hero-main-img">
+
+                <!-- Suzuvchi karta 1: Shifokor -->
+                <div class="floating-card doctor-badge">
+                    <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=100&q=80" alt="Mutaxassis">
+                    <div class="doctor-badge-text">
+                        <h4>Dr. Alisher Karimov</h4>
+                        <span>Mutaxassis shifokor</span>
+                    </div>
+                    <span class="circle-icon"><i class="fa-solid fa-arrow-up-right"></i></span>
+                </div>
+
+                <!-- Suzuvchi karta 2: Dori vositalari tahlili -->
+                <div class="floating-card drug-card">
+                    <div class="drug-info">
+                        <h4>Dori vositalari nazorati</h4>
+                        <p>Nojo'ya ta'sirlarning oldini olish</p>
+                        <div class="drug-tags">
+                            <span>Yurak xuruji</span>
+                            <span>Miya shikastlanishi</span>
+                        </div>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=200&q=80" alt="Dorilar">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3 Percentage Cards -->
+    <section class="metrics-section">
+        <div class="container metrics-grid">
+            <div class="metric-card">
+                <h2>98%</h2>
+                <h4>Umumiy konsultatsiya</h4>
+                <p>Bemorlarning birlamchi tekshiruv va tashxis aniqligidan mamnunlik darajasi.</p>
+            </div>
+            <div class="metric-card">
+                <h2>96%</h2>
+                <h4>Pediatriya xizmati</h4>
+                <p>Bolalar salomatligini tiklash va profilaktik ko'riklarning yuqori samaradorligi.</p>
+            </div>
+            <div class="metric-card">
+                <h2>91%</h2>
+                <h4>Laboratoriya va diagnostika</h4>
+                <p>Zamonaviy uskunalar yordamida tezkor va aniq tahlil natijalari.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Health Partner Section -->
+    <section id="about" class="about-section">
+        <div class="container about-grid">
+            <div class="about-left-img">
+                <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=700&q=80" alt="Klinika jarayoni">
+            </div>
+            <div class="about-right">
+                <div class="about-top-images">
+                    <img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=300&q=80" alt="Uskuna" class="small-rounded-img">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=400&q=80" alt="Klinika binosi" class="medium-rounded-img">
+                </div>
+                <h2>Shunchaki klinika emas — sizning sog'liq bo'yicha hamkoringiz</h2>
+                <p>Biz har bir bemorga individual yondashamiz. Eng so'nggi tibbiy texnologiyalar va mehr-oqibatli parvarishni birlashtirib, sog'lom hayot kechirishingizga ko'maklashamiz.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quality Healthcare Closer to Home (Part 1) -->
+    <section id="quality" class="quality-section">
+        <div class="container">
+            <div class="quality-header">
+                <h2>Sifatli tibbiyot,<br>uyingizga yaqin</h2>
+                <div class="quality-stats">
+                    <div>
+                        <h3>200+</h3>
+                        <span>Shifokorlar</span>
+                    </div>
+                    <div>
+                        <h3>70K+</h3>
+                        <span>Bemorlar</span>
+                    </div>
+                    <div>
+                        <h3>44M</h3>
+                        <span>Muvaffaqiyatli muolaja</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quality-bento">
+                <div class="bento-col-1">
+                    <img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=300&q=80" alt="Laboratoriya">
+                    <h4>Zamonaviy tibbiyot va hamdardlik uyg'unligi</h4>
+                    <a href="#services" class="btn btn-primary">Batafsil</a>
+                </div>
+                <div class="bento-col-2">
+                    <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=600&q=80" alt="Shifokorlar jamoasi">
+                </div>
+                <div class="bento-col-3">
+                    <span class="pill-avatars">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=100&q=80" alt="Avatar">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=100&q=80" alt="Avatar">
+                        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=100&q=80" alt="Avatar">
+                        <span class="pill-arrow"><i class="fa-solid fa-arrow-up-right"></i></span>
+                    </span>
+                    <p>Tajribali mutaxassislarimiz kun-u tun sizning savollaringizga javob berishga va yordam ko'rsatishga tayyor.</p>
+                    <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=300&q=80" alt="Hamshira" class="bento-bottom-right-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="services-top">
+                <h2>Sifatli tibbiyot,<br>uyingizga yaqin</h2>
+                <div class="inline-drug-card">
+                    <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=200&q=80" alt="Kapsulalar">
+                    <div>
+                        <h4>Dori vositalari nazorati</h4>
+                        <p>Xavfsiz davolash protokollarini tanlash</p>
+                        <div class="drug-tags">
+                            <span>Yurak xuruji</span>
+                            <span>Miya shikastlanishi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-card-head">
+                        <div class="service-icon"><i class="fa-solid fa-syringe"></i></div>
+                        <div>
+                            <h4>Emlash va immunizatsiya</h4>
+                            <p>Kattalar va bolalar uchun xavfsiz emlash dasturlari.</p>
+                        </div>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1632053002928-1919605ee6f7?auto=format&fit=crop&w=600&q=80" alt="Emlash">
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-card-head">
+                        <div class="service-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+                        <div>
+                            <h4>To'liq tibbiy ko'rik (Check-up)</h4>
+                            <p>Kasalliklarni erta bosqichda aniqlash uchun kompleks tekshiruv.</p>
+                        </div>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=600&q=80" alt="Tibbiy ko'rik">
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-card-head">
+                        <div class="service-icon"><i class="fa-solid fa-stethoscope"></i></div>
+                        <div>
+                            <h4>Surunkali kasalliklarni boshqarish</h4>
+                            <p>Doimiy nazorat va hayot sifatini yaxshilash bo'yicha reja.</p>
+                        </div>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=600&q=80" alt="Stetoskop">
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-card-head">
+                        <div class="service-icon"><i class="fa-solid fa-truck-medical"></i></div>
+                        <div>
+                            <h4>Tez tibbiy yordam va shoshilinch qabul</h4>
+                            <p>Kutilmagan vaziyatlarda tezkor va malakali birinchi yordam.</p>
+                        </div>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=600&q=80" alt="Tez yordam">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <div class="decor-squares left-squares"></div>
+                <h2>Tashrif buyuring yoki onlayn<br>band qiling — biz tayyormiz</h2>
+                <a href="#contact" class="btn btn-white">Hoziroq bog'lanish</a>
+                <div class="decor-squares right-squares"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="testimonials-header">
+                <h2>His qilinadigan hamdardlik,<br>ishonchli g'amxo'rlik</h2>
+                <span class="pill-avatars">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Mijoz">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Mijoz">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="Mijoz">
+                    <span class="pill-arrow"><i class="fa-solid fa-arrow-up-right"></i></span>
+                </span>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>Klinikadagi tozalik va shifokorlarning e'tibori meni hayratda qoldirdi. Barcha tahlillar tez va aniq chiqdi.</p>
+                    <div class="author">
+                        <div>
+                            <h4>Dilnoza Rahimova</h4>
+                            <span>Toshkent shahri</span>
+                        </div>
+                        <span class="quote-mark">”</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>Farzandimni pediatr ko'rigiga olib keldim. Shifokor bolalar bilan juda yaxshi til topishar ekan, tavsiya qilaman.</p>
+                    <div class="author">
+                        <div>
+                            <h4>Sardor Toshmatov</h4>
+                            <span>Tadbirkor</span>
+                        </div>
+                        <span class="quote-mark">”</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>Onlayn navbat olish tizimi juda qulay. Hech qanday kutishlarsiz o'z vaqtimda shifokor qabuliga kirdim.</p>
+                    <div class="author">
+                        <div>
+                            <h4>Malika Usmonova</h4>
+                            <span>O'qituvchi</span>
+                        </div>
+                        <span class="quote-mark">”</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>Menyu</h4>
+                <ul>
+                    <li><a href="#about">Biz haqimizda</a></li>
+                    <li><a href="#services">Xizmatlarimiz</a></li>
+                    <li><a href="#quality">Afzalliklar</a></li>
+                    <li><a href="#testimonials">Fikrlar</a></li>
+                    <li><a href="#hero">Bosh sahifa</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Havolalar</h4>
+                <ul>
+                    <li><a href="#">Maxfiylik siyosati</a></li>
+                    <li><a href="#">Foydalanish shartlari</a></li>
+                    <li><a href="#">Karyera</a></li>
+                    <li><a href="#">Hamkorlik</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Aloqa</h4>
+                <ul class="contact-list">
+                    <li>Amir Temur shoh ko'chasi, Toshkent</li>
+                    <li>+998 71 200 00 00</li>
+                    <li>info@mecliw.uz</li>
+                </ul>
+            </div>
+
+            <div class="footer-col subscribe-col">
+                <h4>Yangiliklarga obuna</h4>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Email manzilingiz" required>
+                    <button type="submit" aria-label="Obuna bo'lish"><i class="fa-solid fa-arrow-up-right"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>Copyright © 2026 Mecliw. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
